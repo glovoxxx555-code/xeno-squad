@@ -1,0 +1,8 @@
+{
+  "appId": "com.xenosquad.game",
+  "appName": "XENO SQUAD",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
